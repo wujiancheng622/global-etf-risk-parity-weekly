@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "global-etf-risk-parity-weekly"
+version = "1.0.0"
+description = "Weekly fixed-half risk parity allocation for four onshore ETFs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+]
+
+[project.scripts]
+etf-risk-parity = "etf_risk_parity.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["etf_risk_parity*"]
